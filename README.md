@@ -16,9 +16,6 @@
 - heaavy proship / darkship discomfort . 
 
  i can take small things to heart sometimes so please b mindful of this! im pretty understanding in most cases, but i do appreciate kindness ^_^))
-
-![image](https://github.com/user-attachments/assets/68eefb3f-855b-4131-aacc-3a91a293b94d)
-
    ‿‿‿‿ 
 
 i luv all my friends very very much! pls neva die guys youre awesome
