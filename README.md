@@ -1,14 +1,13 @@
-<img width="640" height="116" alt="image" src="https://github.com/user-attachments/assets/5b92876a-bfcf-48ad-83fb-96e20114999a" />
 
 <img width="2500" height="2021" alt="image" src="https://github.com/user-attachments/assets/f1eb9ffc-bddb-4023-b0e3-702029df8abb" />
 
 ## read me 0u0!!
 
- - cuddles ahhh!!! cuddles are SO appreciated. dont be afraid to, i am always happy to cud :-)🤎
+ - cuddles ahhh!!! cuddles are SO appreciated. dont be afraid to, i am always happy to cud :-)<3
  - interact if you like IWTV! GOOD OMENS!!!!! DISCO ELYSIUM!!! HOMESTUCK!!! star trek, HANNIBAL!!, *cabaret*, loki, house MD, scream 1996!!! dead poets society, or brokeback mtn! 
  - CHARACTERS THAT ARE DEAR TO ME! my sons and daughters! michael the distortion, aradia megido, sollux captor, feferi peixes, lestat de lioncourt, crowley, kim kitsuragi.
    
-<img width="640" height="51" alt="image" src="https://github.com/user-attachments/assets/46b38ba3-1965-41a5-8b17-02847e0e2b3b" />
+<img width="560" height="22" alt="image" src="https://github.com/user-attachments/assets/de6bf8c4-79b3-4d86-aa2b-7e0db0121cf8" />
 
 ## BYI!!
 - i ALWAYS say goodbye before i leave! if i do not, i am having wifi issues / fell asleep. :-)
