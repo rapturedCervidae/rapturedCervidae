@@ -6,7 +6,7 @@
 
  - cuddles ahhh!!! cuddles are SO appreciated. dont be afraid to, i am always happy to cud :-)🤎
  - interact if you like IWTV! GOOD OMENS!!!!! DISCO ELYSIUM!!! HOMESTUCK!!! star trek, HANNIBAL!!, *cabaret*, loki, house MD, scream 1996!!! dead poets society, or brokeback mtn! 
- - CHARACTERS THAT ARE DEAR TO ME! my sons and daughters! aradia megido, sollux captor, feferi peixes, lestat de lioncourt, crowley, kim kitsuragi, neil perry + todd anderson .
+ - CHARACTERS THAT ARE DEAR TO ME! my sons and daughters! michael the distortion, aradia megido, sollux captor, feferi peixes, lestat de lioncourt, crowley, kim kitsuragi.
    
 <img width="640" height="51" alt="image" src="https://github.com/user-attachments/assets/46b38ba3-1965-41a5-8b17-02847e0e2b3b" />
 
