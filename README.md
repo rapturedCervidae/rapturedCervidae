@@ -1,6 +1,6 @@
-<img width="640" height="51" alt="image" src="https://github.com/user-attachments/assets/ae1e8e45-8e54-49bd-806d-0b649885d274" />
+[<img width="640" height="51" alt="image" src="https://github.com/user-attachments/assets/ae1e8e45-8e54-49bd-806d-0b649885d274" />](https://64.media.tumblr.com/4e9149f113b15158da771dc5007ef755/58f7aab5fef60ba9-09/s640x960/016d39154ff2d6c591b2fe639c9f78bb8b9843bf.pnj)
 
-![image](https://github.com/user-attachments/assets/69b838f1-e66a-47ea-97f3-b26652e373d0)
+[![image](https://github.com/user-attachments/assets/69b838f1-e66a-47ea-97f3-b26652e373d0)](https://images.squarespace-cdn.com/content/v1/6398e5b4b3dd441ead33860a/03afcfb3-f6f8-4159-b57f-1d6da0706afb/RUN_FROM_CAR.jpg?format=2500w)
 
 ## read me 0u0!!
 
