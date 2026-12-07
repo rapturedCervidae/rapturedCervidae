@@ -17,7 +17,7 @@
 
  i can take small things to heart sometimes so please b mindful of this! im pretty understanding in most cases, but i do appreciate kindness ^_^))
    ‿‿‿‿ 
-<div class="tenor-gif-embed" data-postid="2236111976376074687" data-share-method="host" data-aspect-ratio="1.33155" data-width="100%"><a href="https://tenor.com/view/cabaret-emcee-alan-cumming-gif-2236111976376074687">Cabaret Emcee GIF</a>from <a href="https://tenor.com/search/cabaret-gifs">Cabaret GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
 
-i luv all my friends very very much! pls neva die guys youre awesome
+<img width="340" height="375" alt="image" src="https://github.com/user-attachments/assets/90f19de2-881a-49fb-9d70-4068cfd39dcc" />
+
 
