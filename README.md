@@ -4,7 +4,7 @@
 ## read me 0u0!!
 
  - cuddles are SO appreciated, dont be afraid to at all!!! you don't even have to ask!!
- - interact if you like IWTV! TMA!!!!! DISCO ELYSIUM!!! HOMESTUCK!!! GEESE (the band), HANNIBAL!!, CABARET!! good omens, or dead poets society hehe!
+ - interact if you like *IWTV! TMA!!!!! DISCO ELYSIUM!!! HOMESTUCK!!! GEESE (the band), HANNIBAL!!, CABARET!! good omens*, or *dead poets society* hehe!
  - CHARACTERS THAT ARE DEAR TO ME! my sons and daughters! michael the distortion, aradia megido, sollux captor, feferi peixes, lestat de lioncourt, crowley, kim kitsuragi.
  - i loooove... SPIRALS!! THE SUN!! BIRDS!! And the bass!!!!!!!! :-DDD recommend me symphonies or bass solos you enjoy!
    
