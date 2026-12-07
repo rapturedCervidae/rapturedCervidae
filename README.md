@@ -18,5 +18,4 @@
  i can take small things to heart sometimes so please b mindful of this! im pretty understanding in most cases, but i do appreciate kindness ^_^))
    ‿‿‿‿ 
 
-
-
+<img width="498" height="374" alt="cabaret-emcee-2" src="https://github.com/user-attachments/assets/8ea4fc08-9072-464e-849e-de61961a649b" />
