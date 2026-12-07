@@ -1,4 +1,4 @@
-![geese counter on GitHub](https://komarev.com/ghpvc/?username=rapturedCervidae)
+![Profile views](https://komarev.com)&label=geese
 <img width="2500" height="2021" alt="image" src="https://github.com/user-attachments/assets/f1eb9ffc-bddb-4023-b0e3-702029df8abb" />
 
 ## read me 0u0!!
