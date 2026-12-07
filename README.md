@@ -11,7 +11,7 @@
    
 <img width="560" height="22" alt="image" src="https://github.com/user-attachments/assets/de6bf8c4-79b3-4d86-aa2b-7e0db0121cf8" />
 
-## BYI!!
+## ☞ BYI!!
 - i ALWAYS say goodbye before i leave! if i do not, i am having wifi issues / fell asleep. :-)
 - if i bug you with anything i do, plsplspls tell me! i hate makin people feel bad and id always love to know how i can improve.
 - if im covering / behind someone and it doesnt look like cuds, it's likely that i have them hidden! if this happens pls tell me so i know to move :-D.
