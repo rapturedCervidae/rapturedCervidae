@@ -19,3 +19,4 @@
    ‿‿‿‿ 
 
 i luv all my friends very very much! pls neva die guys youre awesome
+<img width="498" height="374" alt="image" src="https://github.com/user-attachments/assets/16d671a0-1eb5-47f0-96c2-332c13d177cb" />
