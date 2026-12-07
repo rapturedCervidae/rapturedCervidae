@@ -2,7 +2,7 @@
      ☽☾ welcome! hello! hi! ehehehe!! ☺︎
 <img width="2500" height="2021" alt="image" src="https://github.com/user-attachments/assets/f1eb9ffc-bddb-4023-b0e3-702029df8abb" />
 
-## read me 0u0!!
+## ☥ read me 0u0!!
 
  - cuddles are SO appreciated, dont be afraid to at all!!! you don't even have to ask!!
  - interact if you like *IWTV! TMA!!!!! DISCO ELYSIUM!!! HOMESTUCK!!! GEESE (the band), HANNIBAL!!, CABARET!! good omens*, or *dead poets society* hehe!
