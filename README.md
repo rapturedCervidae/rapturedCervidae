@@ -18,6 +18,5 @@
  i can take small things to heart sometimes so please b mindful of this! im pretty understanding in most cases, but i do appreciate kindness ^_^))
    ‿‿‿‿ 
 
-<img width="340" height="375" alt="image" src="https://github.com/user-attachments/assets/90f19de2-881a-49fb-9d70-4068cfd39dcc" />
 
 
